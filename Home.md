@@ -1,6 +1,7 @@
 # comBGC
 
 comBGC is a tool that can be used to combine the results of the prediction tools deepBGC, GECCO, and antiSMASH for detecting bionsynthetic gene clusters (BGCs). It combines the results of all three tools and adds different filters, so only high quality BGCs are included. Additionally, the datasets undergo a merging step that compares all BGCs on the same contig, filtering out overlapping ones while retaining the larger BGC. This process removes redundancy and integrates the results of the prediction tool, ensuring that no duplicate BGCs are included in the final table. The final table exclusively displays non-duplicated, high-quality BGCs, ensuring that each BGC appears only once. It provides essential information, such as the prediction tool used and product class, in a clear and concise format.
+
 ### Installation
 ---
 To use comBGC, you first need to create an environment using **conda**:
@@ -67,6 +68,11 @@ Using `--help` gives you an overview of all parameters that can be modified, of 
        tests/deepbgc_example/ECO010-megahit/ECO010-megahit.bgc.tsv \
        tests/gecco_example/ECO010-megahit/ECO010-megahit.clusters.tsv \
     -o ./output/ --cores 10
+### Output interpreatation
+---
+The final table contains high-quality, non-duplicated BGCs, with essential information like prediction tool used, product class, and BGC probability.
+
+<img width="1178" alt="Example_combgc_output" src="https://github.com/user-attachments/assets/d298ba0e-43f8-41e6-ba9d-f74a572a4c6b" />
 
 
 ### Authors
@@ -76,3 +82,6 @@ This tool was initiated by Jasmin Frangenberg (@jasmezz) and expanded by Tom Ric
 ### Funding
 ---
 This project was funded by Werner Siemens Foundation grant ‘Palaeobiotechnology’
+
+![wss](https://github.com/user-attachments/assets/407efe38-318a-4ab9-9e28-b15b872e823a)
+

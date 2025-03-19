@@ -1,4 +1,3 @@
-# comBGC
 
 comBGC is a tool that can be used to combine the results of the prediction tools deepBGC, GECCO, and antiSMASH for detecting bionsynthetic gene clusters (BGCs). It combines the results of all three tools and adds different filters, so only high quality BGCs are included. Additionally, the datasets undergo a merging step that compares all BGCs on the same contig, filtering out overlapping ones while retaining the larger BGC. This process removes redundancy and integrates the results of the prediction tool, ensuring that no duplicate BGCs are included in the final table. The final table exclusively displays non-duplicated, high-quality BGCs, ensuring that each BGC appears only once. It provides essential information, such as the prediction tool used and product class, in a clear and concise format.
 

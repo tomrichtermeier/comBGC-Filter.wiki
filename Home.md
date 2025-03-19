@@ -1,3 +1,4 @@
+## comBGC: Combining and Filtering BGC Predictions
 **comBGC** is a bioinformatics tool that integrates and refines biosynthetic gene cluster (**BGC**) predictions from **deepBGC, GECCO, and antiSMASH**. By removing redundancy and applying strict filtering, it ensures that only **high-confidence BGCs** are retained for analysis.
 
 **How It Works**

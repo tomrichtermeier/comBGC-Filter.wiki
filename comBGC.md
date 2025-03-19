@@ -67,12 +67,31 @@ Using `--help` gives you an overview of all parameters that can be modified, of 
        tests/deepbgc_example/ECO010-megahit/ECO010-megahit.bgc.tsv \
        tests/gecco_example/ECO010-megahit/ECO010-megahit.clusters.tsv \
     -o ./output/ --cores 10
-### Output interpreatation
+
+
+### Output Interpreatation & Interactive Exploration
 ---
-The final table contains high-quality, non-duplicated BGCs, with essential information like prediction tool used, product class, and BGC probability.
+The final output of comBGC is a structured table containing high-quality, non-duplicated BGCs, ensuring each BGC appears only once. The table integrates results from multiple prediction tools, applying filters and merging overlapping clusters.
 
 <img width="1178" alt="Example_combgc_output" src="https://github.com/user-attachments/assets/d298ba0e-43f8-41e6-ba9d-f74a572a4c6b" />
 
+#### Understanding the merging step
+One of the key steps in comBGC is the merging of overlapping BGCs. If multiple prediction tools detect BGCs on the same contig and their coordinates overlap, the tool selects the largest BGC and merges the overlapping entries into a single entry. The merged column indicates how many predictions were combined into that final BGC.
+
+Example:
+* A BGC with merged = 3 means that three overlapping BGCs from different tools (e.g., antiSMASH, GECCO, and deepBGC) were consolidated into one non-redundant entry.
+
+#### How to use the output?
+In addition to the command-line functionality, comBGC provides a graphical user interface (GUI) called [comBGC-Interface](https://github.com/tomrichtermeier/comBGC-Interface), which allows users to visually explore and filter their BGC prediction results.
+
+📌 Key Features of comBGC-Interface:  
+✅ Upload the final output file from comBGC for interactive exploration  
+✅ Filter BGCs based on specific criteria, such as product class  
+✅ View the table with all high-quality, non-redundant BGCs  
+✅ Generate graphs summarizing BGC distributions, product classes, and tool contributions  
+✅ Locally installable and runs using Python  
+
+📖 For detailed instructions check the official [comBGC-Interface](https://github.com/tomrichtermeier/comBGC-Interface) repository
 
 ### Authors
 ---

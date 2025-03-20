@@ -16,7 +16,7 @@ By integrating multiple prediction tools and applying rigorous filtering, comBGC
 ### ⚙️ Installation
 To install comBGC, first create a **Conda environment**:
     
-    conda create -n combgc
+    conda create -n combgc python=3.11
     conda activate combgc
 
 Then, install comBGC using **pip**:

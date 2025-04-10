@@ -43,7 +43,7 @@ Using `--help` gives you an overview of all parameters that can be modified, of 
 | Parameter        | Description                                         |
 |------------------|-----------------------------------------------------|
 | `--min_length`    | Minimum length [bp] of a BGC to keep (**default: 3000 bp**) |
-| `--contig_edge`   | Exclude BGCs within X bases of contig edges (**default: 2 bp**) |
+| `--contig_edge`   | Exclude BGCs within X bases of contig edges / Set it to -1 to disable this filter (**default: 2 bp**)|
 
 **Metadata Options**
 | Parameter        | Description                                         |

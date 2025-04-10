@@ -62,9 +62,9 @@ Using `--help` gives you an overview of all parameters that can be modified, of 
 ### 📌 Example Usage
 
     combgc \
-    -i tests/antismash_example/ECO010-megahit/ECO010-megahit.gbk \
-       tests/deepbgc_example/ECO010-megahit/ECO010-megahit.bgc.tsv \
-       tests/gecco_example/ECO010-megahit/ECO010-megahit.clusters.tsv \
+    -i tests/antismash_example/sample1-megahit/sample1-megahit.gbk \
+       tests/deepbgc_example/sample1-megahit/sample1-megahit.bgc.tsv \
+       tests/gecco_example/sample1-megahit/sample1-megahit.clusters.tsv \
     -o ./output/ --cores 10
 
 ---

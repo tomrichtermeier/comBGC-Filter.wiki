@@ -23,6 +23,9 @@ Then, install comBGC using **pip**:
 
     pip install combgc
 
+or using **conda**:
+
+    conda install tomrichtermeier::combgc
 
 ---
 ### 💻 Using comBGC
